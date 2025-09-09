@@ -1,0 +1,63 @@
+.likesListModal {
+  &__header {
+    padding-bottom: 18px;
+    border-bottom: 1px solid $color-border;
+
+    & > p {
+      font-size: 20px;
+      text-align: center;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    padding-top: 18px;
+    gap: 18px;
+  }
+
+  &__like {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid $color-border;
+    border-bottom: 1px solid $color-border;
+    padding: 10px 5%;
+  }
+
+  &__button {
+    width: 50%;
+  }
+
+  &__profileInfo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    & img {
+      width: 40px;
+      border-radius: 100%;
+
+      &:hover {
+        cursor: pointer;
+      }
+    }
+
+    & p {
+      word-break: break-word;
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+@media (max-width: 425px) {
+  .likesListModal {
+    &__profileInfo {
+      flex-direction: column;
+      align-items: start;
+      gap: 5px;
+    }
+  }
+}

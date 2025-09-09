@@ -1,0 +1,88 @@
+.chatRoomPage {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+
+  &__header {
+    border-bottom: 1px solid $color-border;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+
+    & > img {
+      width: 40px;
+      border-radius: 100%;
+    }
+  }
+
+  &__messageList {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    &::-webkit-scrollbar {
+      opacity: 0;
+    }
+  }
+
+  &__content {
+    width: 100%;
+    white-space: wrap;
+    word-break: break-word;
+  }
+
+  &__date {
+    width: 100%;
+    color: darken($color-border, 15%);
+    font-size: 12px;
+    text-align: end;
+  }
+
+  &__messageItem {
+    border: 1px solid $color-border;
+    border-radius: 20px;
+    padding: 10px;
+    width: 50%;
+
+    &--right {
+      align-self: flex-end;
+      background-color: lighten($color-blue-light-ver, 45%);
+    }
+
+    &--rightNotRead {
+      align-self: flex-end;
+      background-color: lighten($color-blue-light-ver, 35%);
+    }
+
+    &--left {
+      background-color: lighten($color-border, 10%);
+    }
+
+    &--leftNotRead {
+      background-color: lighten($color-border, 5%);
+    }
+  }
+
+  &__transp {
+    color: transparent;
+    padding: 10px;
+  }
+
+  &__input {
+    border-top: 1px solid #ccc;
+  }
+
+  &__input {
+    display: flex;
+    gap: 10px;
+    padding: 10px 5%;
+  }
+
+  &__button {
+    width: 45px;
+  }
+}

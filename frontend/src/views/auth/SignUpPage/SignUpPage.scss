@@ -1,0 +1,84 @@
+.signUpPage {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signUpPageForm {
+  width: 42%;
+  padding: 50px 91px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid $color-border;
+  gap: 42px;
+
+  &__header {
+    font-size: clamp(25px, 5vw, 32px);
+    font-weight: 500;
+    font-family: $font-family-text-medium;
+  }
+
+  &__form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  &__buttons {
+    width: 100%;
+    padding: 0 66px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  &__link {
+    font-size: $font-text-size;
+    color: $color-link;
+    cursor: pointer;
+    font-family: $font-family-text-regular;
+
+    &:hover {
+      color: darken($color-link, 10%);
+    }
+  }
+}
+
+@media (max-width: 1260px) {
+  .signUpPageForm {
+    width: 60%;
+    padding: 50px 20px;
+
+    &__buttons {
+      padding: 0 30px;
+    }
+  }
+}
+
+@media (max-width: 538px) {
+  .signUpPageForm {
+    width: 90%;
+    gap: 20px;
+
+    &__form {
+      gap: 10px;
+    }
+
+    &__buttons {
+      gap: 5px;
+    }
+  }
+}

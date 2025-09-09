@@ -1,0 +1,56 @@
+.notificationPage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__header {
+    border-bottom: 1px solid $color-border;
+    padding: 18px 0px;
+
+    & > p {
+      font-size: 20px;
+      text-align: center;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0px 5%;
+    padding: 10px 5%;
+    border: 1px solid $color-border;
+    border-radius: 20px;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    width: 80%;
+    gap: 20px;
+
+    & i {
+      font-size: 10px;
+    }
+  }
+
+  &__postImg {
+    width: 50px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  &__userAvatar {
+    width: 40px;
+    border-radius: 100%;
+  }
+}

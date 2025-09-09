@@ -1,0 +1,60 @@
+.modal-window {
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(23, 8, 8, 0.186);
+  backdrop-filter: blur(5px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.5s all;
+}
+.modal-window.active {
+  opacity: 1;
+  pointer-events: all;
+}
+.modal-window__content {
+  padding: 18px 0;
+  border-radius: 20px;
+  background-color: white;
+  width: 40%;
+  height: 400px;
+
+  display: flex;
+  flex-direction: column;
+}
+.modal-scrollable {
+  overflow-y: auto;
+  flex: 1;
+  &::-webkit-scrollbar {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 1122px) {
+  .modal-window__content {
+    width: 50%;
+  }
+}
+
+@media (max-width: 922px) {
+  .modal-window__content {
+    width: 60%;
+  }
+}
+
+@media (max-width: 722px) {
+  .modal-window__content {
+    width: 70%;
+  }
+}
+
+@media (max-width: 622px) {
+  .modal-window__content {
+    width: 80%;
+  }
+}

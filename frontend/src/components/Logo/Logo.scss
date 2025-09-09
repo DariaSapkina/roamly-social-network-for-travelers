@@ -1,0 +1,10 @@
+.logo {
+	font-family: $font-family-logo;
+	text-align: center;
+	color: $color-blue-light-ver;
+	font-size: 64px;
+
+	&-left {
+		text-align: left;
+	}
+}

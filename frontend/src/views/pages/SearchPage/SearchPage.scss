@@ -1,0 +1,38 @@
+.searchPage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__header {
+    border-bottom: 1px solid $color-border;
+    padding: 18px 0px;
+
+    & > p {
+      font-size: 20px;
+      text-align: center;
+    }
+  }
+
+  &__button,
+  &__input {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  &__userItem {
+    margin-bottom: 20px;
+    cursor: pointer;
+  }
+
+  &__userInfo {
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+    gap: 20px;
+
+    & > img {
+      width: 50px;
+      border-radius: 100%;
+    }
+  }
+}

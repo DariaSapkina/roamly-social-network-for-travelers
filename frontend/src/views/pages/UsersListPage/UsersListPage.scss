@@ -1,0 +1,57 @@
+.usersListPage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__header {
+    border-bottom: 1px solid $color-border;
+    padding: 18px 0px;
+
+    & > p {
+      font-size: 20px;
+      text-align: center;
+    }
+  }
+
+  &__input {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  &__userList {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  &__userItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 5%;
+  }
+
+  &__userInfo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    & > img {
+      width: 30px;
+      border-radius: 100%;
+    }
+
+    & > p {
+      font-size: 16px;
+      word-break: break-word;
+    }
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
+
+  &__button {
+    width: 50%;
+  }
+}

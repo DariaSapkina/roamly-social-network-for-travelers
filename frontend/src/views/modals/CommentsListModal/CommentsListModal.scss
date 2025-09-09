@@ -1,0 +1,82 @@
+.commentsListModal {
+  position: relative;
+
+  &__header {
+    padding-bottom: 18px;
+    border-bottom: 1px solid $color-border;
+
+    & > p {
+      font-size: 20px;
+      text-align: center;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    padding-top: 18px;
+    gap: 18px;
+  }
+
+  &__comment {
+    border-top: 1px solid $color-border;
+    border-bottom: 1px solid $color-border;
+    padding: 10px 5%;
+  }
+
+  &__commentHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+
+  &__userInfo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    & img {
+      width: 30px;
+      border-radius: 100%;
+    }
+
+    & p {
+      word-break: break-word;
+    }
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
+
+  &__buttonDelete {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: $color-maintext-light-ver;
+
+    & svg path {
+      color: $color-maintext-light-ver;
+      transition: all 0.3s;
+    }
+
+    &:hover {
+      cursor: pointer;
+
+      & svg path {
+        color: darken($color-maintext-light-ver, 40%);
+      }
+    }
+  }
+
+  &__input {
+    display: flex;
+    gap: 10px;
+    padding: 10px 5% 0px 5%;
+  }
+
+  &__button {
+    width: 45px;
+  }
+}

@@ -1,0 +1,67 @@
+.signUpFillProfilePage {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signUpFillProfilePageForm {
+  width: 42%;
+  padding: 50px 91px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid $color-border;
+  gap: 42px;
+
+  &__inputs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  &__radioes {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border: none;
+    outline: none;
+  }
+
+  &__buttons {
+    width: 100%;
+    padding: 0 66px;
+  }
+}
+
+@media (max-width: 1260px) {
+  .signUpFillProfilePageForm {
+    width: 60%;
+    padding: 50px 20px;
+
+    &__buttons {
+      padding: 0 30px;
+    }
+  }
+}
+
+@media (max-width: 538px) {
+  .signUpFillProfilePageForm {
+    width: 90%;
+    gap: 20px;
+
+    &__inputs {
+      gap: 10px;
+    }
+  }
+}

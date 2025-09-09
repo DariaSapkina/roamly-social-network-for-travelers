@@ -1,0 +1,122 @@
+.post {
+  padding: 30px 10%;
+  border-bottom: 1px solid $color-border;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__userInfo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__userAvatar {
+    width: 40px;
+    border-radius: 100%;
+  }
+
+  &__buttonDelete {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: $color-maintext-light-ver;
+
+    & svg path {
+      color: $color-maintext-light-ver;
+      transition: all 0.3s;
+    }
+
+    &:hover {
+      cursor: pointer;
+
+      & svg path {
+        color: darken($color-maintext-light-ver, 40%);
+      }
+    }
+  }
+
+  &__img {
+    width: 100%;
+  }
+
+  &__buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    & button {
+      background-color: transparent;
+      border: none;
+      outline: none;
+
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+
+  &__likeInfo,
+  &__commentInfo {
+    display: flex;
+    align-items: start;
+    gap: 5px;
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
+
+  &__buttonLike {
+    & svg path {
+      color: $color-maintext-light-ver;
+      transition: all 0.3s;
+    }
+
+    &:hover {
+      cursor: pointer;
+
+      & svg path {
+        color: darken($color-maintext-light-ver, 40%);
+      }
+    }
+
+    &.liked {
+      & svg path {
+        color: red;
+        transition: all 0.3s;
+      }
+    }
+  }
+
+  &__buttonComment {
+    & svg path {
+      color: $color-maintext-light-ver;
+      transition: all 0.3s;
+    }
+
+    &:hover {
+      cursor: pointer;
+
+      & svg path {
+        color: darken($color-maintext-light-ver, 40%);
+      }
+    }
+  }
+
+  &__date,
+  &__location {
+    color: $color-border;
+    font-size: 12px;
+  }
+
+  &__location {
+    cursor: pointer;
+  }
+}

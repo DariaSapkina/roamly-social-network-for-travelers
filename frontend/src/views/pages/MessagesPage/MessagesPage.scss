@@ -1,0 +1,82 @@
+.messagesPage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__header {
+    border-bottom: 1px solid $color-border;
+    padding: 18px 0px;
+
+    & > p {
+      font-size: 20px;
+      text-align: center;
+    }
+  }
+
+  &__input {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  &__chatList {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 0px 5%;
+    width: 100%;
+  }
+
+  &__chatItem {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 5%;
+    border: 1px solid $color-border;
+    border-radius: 20px;
+    gap: 10px;
+    transition: all 0.3s;
+
+    & > img {
+      width: 10%;
+      border-radius: 100%;
+    }
+
+    &--notRead {
+      background-color: lighten($color-blue-light-ver, 40%);
+    }
+
+    &:hover {
+      background-color: darken($color-background-light-ver, 5%);
+      cursor: pointer;
+    }
+  }
+
+  &__userInfo {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+
+    & > p {
+      width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  &__info {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__date {
+    align-self: flex-start;
+    width: 10%;
+    font-size: 14px;
+  }
+}

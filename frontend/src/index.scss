@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "K2D";
+  src: url("./fonts/K2D/K2D-Medium.ttf");
+}
+
+@font-face {
+  font-family: "RobotoRegular";
+  src: url("./fonts/Roboto/Roboto-Regular.ttf");
+}
+
+@font-face {
+  font-family: "RobotoMedium";
+  src: url("./fonts/Roboto/Roboto-Medium.ttf");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: $color-maintext-light-ver;
+  font-family: "RobotoRegular";
+}
+
+body {
+  background-color: $color-background-light-ver;
+}
+
+ul {
+  list-style: none;
+}
